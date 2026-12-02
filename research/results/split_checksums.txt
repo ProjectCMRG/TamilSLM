@@ -1,0 +1,4 @@
+Checksums written 2026-12-02
+06be3505c3645e602e8e83339cf91c2f803c4b151855e9a8d33f862ee70479ab  train.jsonl  32 rows
+f05999c0d1fdcdbb46daac42aacc5488f4e7c65f0dd0bacc39f0a463d8e01f25  val.jsonl  6 rows
+d701ad2af3efe71060dde1dacc981c1af003058e01a032e41fdade592b7ef5e4  test.jsonl  10 rows

@@ -1,0 +1,8 @@
+{
+  "python.testing.pytestEnabled": true,
+  "files.encoding": "utf8",
+  "files.eol": "\n",
+  "editor.unicodeHighlight.allowedLocales": { "ta": true },
+  "[markdown]": { "editor.wordWrap": "on" },
+  "terminal.integrated.env.windows": { "PYTHONUTF8": "1" }
+}

@@ -1,0 +1,7 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = ["ignore:builtin type:DeprecationWarning"]
+
+[tool.ruff.lint]
+ignore = ["C405", "SIM905"]

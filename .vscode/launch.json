@@ -1,0 +1,6 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "Terminal tutor", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/bf.py", "args": ["chat"], "console": "integratedTerminal" }
+  ]
+}

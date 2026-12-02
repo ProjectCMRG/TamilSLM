@@ -1,0 +1,38 @@
+Python 3.13.14
+Requirement already satisfied: pymupdf>=1.24 in .\.venv\Lib\site-packages (from -r requirements.txt (line 2)) (2.2)
+Collecting fonttools>=4.50 (from -r requirements.txt (line 3))
+  Downloading fonttools-4.69.1-cp313-cp313-win_amd64.whl.metadata (150 kB)
+Requirement already satisfied: pytest>=8 in .\.venv\Lib\site-packages (from -r requirements.txt (line 5)) (9.2.0)
+Requirement already satisfied: networkx in .\.venv\Lib\site-packages (from pymupdf>=1.24->-r requirements.txt (line 2)) (3.7)
+Requirement already satisfied: numpy in .\.venv\Lib\site-packages (from pymupdf>=1.24->-r requirements.txt (line 2)) (2.5.5)
+Requirement already satisfied: onnxruntime in .\.venv\Lib\site-packages (from pymupdf>=1.24->-r requirements.txt (line 2)) (1.32.0)
+Requirement already satisfied: pyyaml in .\.venv\Lib\site-packages (from pymupdf>=1.24->-r requirements.txt (line 2)) (6.0.4)
+Requirement already satisfied: pymupdf-layout==2.2 in .\.venv\Lib\site-packages (from pymupdf>=1.24->-r requirements.txt (line 2)) (2.2)
+Requirement already satisfied: psutil in .\.venv\Lib\site-packages (from pymupdf>=1.24->-r requirements.txt (line 2)) (7.2.2)
+Requirement already satisfied: tabulate in .\.venv\Lib\site-packages (from pymupdf>=1.24->-r requirements.txt (line 2)) (0.10.0)
+Requirement already satisfied: pymupdf4llm==2.2 in .\.venv\Lib\site-packages (from pymupdf>=1.24->-r requirements.txt (line 2)) (2.2)
+Requirement already satisfied: colorama>=0.4 in .\.venv\Lib\site-packages (from pytest>=8->-r requirements.txt (line 5)) (0.4.6)
+Requirement already satisfied: iniconfig>=2 in .\.venv\Lib\site-packages (from pytest>=8->-r requirements.txt (line 5)) (2.3.1)
+Requirement already satisfied: packaging>=24 in .\.venv\Lib\site-packages (from pytest>=8->-r requirements.txt (line 5)) (26.4)
+Requirement already satisfied: pluggy<2,>=1.6 in .\.venv\Lib\site-packages (from pytest>=8->-r requirements.txt (line 5)) (1.7.0)
+Requirement already satisfied: pygments>=2.15 in .\.venv\Lib\site-packages (from pytest>=8->-r requirements.txt (line 5)) (2.21.0)
+Requirement already satisfied: flatbuffers in .\.venv\Lib\site-packages (from onnxruntime->pymupdf>=1.24->-r requirements.txt (line 2)) (25.12.19)
+Requirement already satisfied: protobuf>=4.25.8 in .\.venv\Lib\site-packages (from onnxruntime->pymupdf>=1.24->-r requirements.txt (line 2)) (7.36.2)
+Downloading fonttools-4.69.1-cp313-cp313-win_amd64.whl (3.0 MB)
+   ---------------------------------------- 3.0/3.0 MB 2.9 MB/s  0:00:01
+Installing collected packages: fonttools
+Successfully installed fonttools-4.69.1
+
+[notice] A new release of pip is available: 26.1.2 -> 26.3
+[notice] To update, run: D:\building-futures\building-futures\.venv\Scripts\python.exe -m pip install --upgrade pip
+============================= test session starts =============================
+platform win32 -- Python 3.13.14, pytest-9.2.0, pluggy-1.7.0
+rootdir: D:\building-futures\building-futures
+configfile: pyproject.toml
+testpaths: tests
+collected 23 items
+
+tests\test_pipeline.py .......................                           [100%]
+
+============================= 23 passed in 7.92s ==============================
+SETUP OK 

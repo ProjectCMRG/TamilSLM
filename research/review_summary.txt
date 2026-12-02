@@ -1,0 +1,75 @@
+﻿Textbook-Based Question & Answer Quality Review Summary
+======================================================
+Input file: research/candidate_review.csv
+Output file: research/candidate_review_completed.csv
+
+Total rows reviewed: 300
+Accepted: 181
+Edited: 49
+Rejected: 70
+
+Rejection counts by reason:
+  - non_standalone: 8
+  - non_standalone: Answer depends on Example 19 and cannot stand alone.: 1
+  - non_standalone: Answer refers to 'this circuit' and cannot stand alone.: 1
+  - non_standalone: Answer starts with context-dependent 'இதன்' and cannot stand alone.: 1
+  - non_standalone: Answer starts with 'Th is ring or whorl' which is context-dependent and cannot stand alone.: 1
+  - non_standalone: Answer starts with 'அவ்வாறு' (context-dependent) and cannot stand alone.: 1
+  - non_standalone: Answer starts with 'இத்தகைய' (Such), which is context-dependent.: 1
+  - non_standalone: Answer starts with 'மேற்கண்ட படத்திலிருந்து' (From the above figure) and cannot stand alone.: 1
+  - non_standalone: Answer 'இத்தகைய சுற்று பக்க இணைப்புச் சுற்று எனப்படும்.' is context-dependent and cannot stand alone.: 1
+  - non_standalone: 'Both the axes' is context-dependent and does not name the X-axis and Y-axis.: 1
+  - non_standalone: Classroom dialogue ('மாணவர்களே, இங்கு, காமராஜ்... கீதா...') cannot stand alone.: 1
+  - non_standalone: Context-dependent on the long division square root steps without stating what is being paired.: 1
+  - non_standalone: 'Half of the gap' is context-dependent without explaining what the gap is.: 1
+  - non_standalone: Refers to '5 அலகுகள் கொண்ட பக்கம்' from a specific 3-4-5 triangle figure.: 1
+  - non_standalone: Refers to an unstated point M(4,3) from the textbook diagram.: 1
+  - non_standalone: Refers to 'the side of measure 5 units' from a specific 3-4-5 triangle figure.: 1
+  - non_standalone: Refers to triangle ABC from Example 5.18 without context.: 1
+  - non_standalone: 'The end product is called soda-lime-silica glass.' is context-dependent and cannot stand alone.: 1
+  - non_standalone: 'these numbers' is context-dependent and does not define scientific notation.: 1
+  - other_reject: 1
+  - other_reject: Answer is a broken fragment defining வேதியியல் மாற்றங்கள் rather than மாற்றங்கள்.: 1
+  - other_reject: Answer is a broken sentence fragment ('வேட்டையாடும் விலங்குகள்) ...') and only defines tertiary consumers, not consumers in general.: 1
+  - other_reject: Broken fragment in both question ('நிகழ்வே மாற்றம் என்றால் என்ன?') and answer ('இருந்து மற்றொரு...').: 1
+  - other_reject: Meaningless question ('உள்ளன என்றால் என்ன?').: 1
+  - other_reject: No meaningful educational value as a standalone definition question.: 1
+  - other_reject: Question asks 'சமன்பாடு என்றால் என்ன?' but answer defines 'ஒருபடிச் சமன்பாடு / நேரியல் சமன்பாடு' (linear equation).: 1
+  - other_reject: Question is grammatically broken and meaningless ('What are since the denominators?'), and the answer is context-dependent.: 1
+  - other_reject: Question 'What is following?' is meaningless and context-dependent.: 1
+  - other_reject: Question 'What is just as plastic?' is meaningless and grammatically broken.: 1
+  - other_reject: Question 'What is one?' is meaningless and extracted from a word problem.: 1
+  - other_reject: Question 'இயங்குகிறது என்றால் என்ன?' is incomplete and meaningless.: 1
+  - wrong_term: 2
+  - wrong_term: Question asks about கழிவுகள் in general, but answer is a fragment defining உயிரினச் சிதைவிற்கு உள்ளாகாத கழிவுகள்.: 1
+  - wrong_term: Question asks about 'பகா எண்கள்' (prime numbers), but answer defines 'இரட்டைப் பகா எண்கள்' (twin primes).: 1
+  - wrong_term: Question asks about 'மகரந்தச்சேர்க்கை' (pollination), but answer defines 'அயல் மகரந்தச்சேர்க்கை' (cross-pollination).: 1
+  - wrong_term: Question asks for 'ஆற்றல்' (energy) instead of 'தன் ஆற்றல்' (specific energy).: 1
+  - wrong_term: Question asks for 'ஒழுங்குபாடு' instead of 'ஊடுபரவல் ஒழுங்குபாடு' (osmoregulation).: 1
+  - wrong_term: Question asks for 'நிறுத்தம்' instead of 'மாதவிடாய் நிறுத்தம்' (menopause).: 1
+  - wrong_term: Question asks for 'பூசுதல்' instead of 'மின்முலாம் பூசுதல்' (electroplating).: 1
+  - wrong_term: Question asks for 'பெயரிடும் முறை' instead of 'இருசொற் பெயரிடும் முறை' (binomial nomenclature).: 1
+  - wrong_term: Question asks for 'வடித்தல்' instead of 'சிதைத்து வடித்தல்' (destructive distillation).: 1
+  - wrong_term: Question asks for 'வளர்ப்பு' instead of 'கூட்டுப் பயிர் வளர்ப்பு' (mixed cropping).: 1
+  - wrong_term: Question asks for 'வினை' (reaction) instead of 'நடுநிலையாக்கல் வினை' (neutralization reaction).: 1
+  - wrong_term: Question asks for 'வெப்பம்' (heat) instead of 'பனிக்கட்டியின் உருகுதலின் உள்ளுறை வெப்பம்' (latent heat of fusion of ice).: 1
+  - wrong_term: Question asks 'அமைத்தல் என்றால் என்ன?' instead of 'கோழிப் பண்ணை அமைத்தல்' / 'பண்ணை அமைத்தல்'.: 1
+  - wrong_term: Question asks 'இதழ்கள் என்றால் என்ன?' instead of 'புல்லி இதழ்கள் என்றால் என்ன?'.: 1
+  - wrong_term: Question asks 'உறுப்புகள் என்றால் என்ன?' instead of 'இனப்பெருக்க உறுப்புகள் என்றால் என்ன?'.: 1
+  - wrong_term: Question asks 'சாந்து என்றால் என்ன?' instead of பாரிஸ் சாந்து, and the answer only explains why it is named after Paris.: 1
+  - wrong_term: Question asks 'செல்லும் கோடுகள் என்றால் என்ன?' instead of 'ஒருபுள்ளி வழிச் செல்லும் கோடுகள் என்றால் என்ன?'.: 1
+  - wrong_term: Question asks 'தளம் என்றால் என்ன?' instead of 'ஆய அச்சுத் தளம் / கார்டீசியன் தளம் என்றால் என்ன?'.: 1
+  - wrong_term: Question asks 'திசைவேகம் என்றால் என்ன?', but answer defines 'சராசரி திசைவேகம்'.: 1
+  - wrong_term: Question asks 'தொகுதி என்றால் என்ன?' instead of 'பிதாகோரியன் மூன்றன் தொகுதி என்றால் என்ன?'.: 1
+  - wrong_term: Question asks 'நிலை என்றால் என்ன?' while the answer defines இயக்கம் and ஓய்வு நிலை.: 1
+  - wrong_term: Question asks 'நிலைத் தரவுகள்' instead of 'இரண்டாம் நிலைத் தரவுகள்'.: 1
+  - wrong_term: Question asks 'நேர்மாறு என்றால் என்ன?' instead of 'பெருக்கல் நேர்மாறு என்றால் என்ன?'.: 1
+  - wrong_term: Question asks 'நோய்கள் என்றால் என்ன?', but answer defines 'தொற்று நோய்கள்'.: 1
+  - wrong_term: Question asks 'பகுதி என்றால் என்ன?' instead of 'முதல் கால் பகுதி என்றால் என்ன?'.: 1
+  - wrong_term: Question asks 'பின்னம்' (fraction), but answer defines 'ஓரலகு பின்னம்' (unit fraction).: 1
+  - wrong_term: Question asks 'புள்ளி' (point), but answer defines 'வெட்டும் புள்ளி' (point of intersection).: 1
+  - wrong_term: Question asks 'மண்டலம் என்றால் என்ன?' instead of 'விண்மீன் மண்டலம் என்றால் என்ன?'.: 1
+  - wrong_term: Question asks 'விலை' (price) instead of 'விற்பனை விலை' (selling price).: 1
+  - wrong_term: Question asks 'விளக்கப்படம்' instead of 'பட விளக்கப்படம்'.: 1
+
+Missing or unreadable textbook pages: 0 (all 300 rows matched to extracted textbook pages in data/interim/*.jsonl)

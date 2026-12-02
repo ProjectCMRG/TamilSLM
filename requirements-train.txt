@@ -1,0 +1,10 @@
+# GPU training server. Install the CUDA build of torch first (see https://pytorch.org/get-started/locally/).
+# Versions are those the smoke test passed with on 2026-12-01 (CPU).
+torch>=2.15
+transformers==5.24.1
+peft==0.22.0
+accelerate==1.16.0
+# QLoRA only:
+bitsandbytes
+# Official chrF++ for paper tables:
+sacrebleu

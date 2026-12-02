@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Run tests", "type": "process", "command": "${command:python.interpreterPath}", "args": ["-m", "pytest"], "problemMatcher": [] },
+    { "label": "Textbook status", "type": "process", "command": "${command:python.interpreterPath}", "args": ["bf.py", "books", "status"], "problemMatcher": [] },
+    { "label": "Extract text", "type": "process", "command": "${command:python.interpreterPath}", "args": ["bf.py", "extract"], "problemMatcher": [] },
+    { "label": "Build index", "type": "process", "command": "${command:python.interpreterPath}", "args": ["bf.py", "index"], "problemMatcher": [] },
+    { "label": "Problem list", "type": "process", "command": "${command:python.interpreterPath}", "args": ["bf.py", "problem", "list"], "problemMatcher": [] }
+  ]
+}

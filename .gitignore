@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+answer.html
+runs/
+*.gguf
+.env
+# Textbooks and derived text: copyright, do not publish without permission
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+data/qa/*
+!data/qa/format_example.jsonl
+# Page images and extracted text from the textbooks
+research/review_pack/
+research/review_sheet.csv
+
+research/candidate_review.csv
+research/review_by_book/
+research/candidate_review_completed.csv
+research/numeric_review.csv
